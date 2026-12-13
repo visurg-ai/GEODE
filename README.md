@@ -42,7 +42,7 @@ Run the mask-scoring example on a CPU with Python 3.10 or later.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/xinyue1chen/GEODE.git
+git clone https://github.com/visurg-ai/GEODE.git
 cd GEODE
 ```
 
