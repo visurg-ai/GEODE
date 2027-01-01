@@ -1,0 +1,3 @@
+# Minimal environment for tools/score_masks.py.
+numpy>=1.26
+Pillow>=10.4

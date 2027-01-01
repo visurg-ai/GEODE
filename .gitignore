@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+.env.*
+checkpoints/
+/data/
+outputs/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+slurm-*.out
+# Local model assets, dependencies and run outputs
+ckpt/
+logs/
+lightning_logs/
+vendor/
+*.pth.tar
+.pytest_cache/
